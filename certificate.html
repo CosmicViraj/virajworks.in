@@ -1,82 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Certifications - Viraj</title>
-  <link rel="stylesheet" href="certstyles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Certifications | Viraj Jadhav</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .projects { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem; }
+    .project-section { margin-top: 2rem; }
+    .intro { margin: 1rem 0 1.5rem; }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1rem; }
+    .project-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #d5d5dd; border-radius: 10px; padding: 1.25rem; overflow-wrap: anywhere; }
+    .project-card h2 { font-size: 1.1rem; line-height: 1.3; margin-bottom: .5rem; }
+    .project-card p { margin-bottom: 1rem; }
+    .project-card a { margin-top: auto; color: #0066cc; font-weight: 600; }
+    @media (max-width: 768px) {
+      header nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin-top: .5rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>🎓 Certifications</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="projects.html">projects</a>
-      <a href="about.html" class="active">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="certificate.html">Certifications</a>
-    </nav>
-    <p>Here are some of the certifications I’ve earned from Google and other platforms.</p>
+    <div class="container">
+      <h1>Certifications</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="certificate.html" class="active" aria-current="page">Certifications</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main class="certifications">
-    <div class="cert-card">
-      <h3>📱 Google Android Developer </h3>
-      <p>Issued by Google for Developers</p>
-      <p><strong>Date:</strong> July 2025</p>
-      <a href="assets/pdf/Android Developer.pdf" target="_blank">View Certificate</a>
+  <main class="projects">
+    <p class="intro">Certifications and courses I’ve completed from Google, LinkedIn Learning and other platforms.</p>
+    <div class="project-grid">
+      <article class="project-card">
+        <h2>Mastercard Cybersecurity</h2>
+        <p>Issued by Mastercard</p>
+        <a href="assets/pdf/Mastercard%20Cybersecurity%20job%20certificate.pdf" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Google Cloud Cybersecurity</h2>
+        <p>Issued by Google Cloud<br>August 2025</p>
+        <a href="assets/pdf/cloud%20cybersecurity.pdf" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Google Android Developer</h2>
+        <p>Issued by Google for Developers<br>July 2025</p>
+        <a href="assets/pdf/Android%20Developer.pdf" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Penetration Testing Essential Training (2021)</h2>
+        <p>Issued by LinkedIn Learning<br>July 2025</p>
+        <a href="https://www.linkedin.com/learning/certificates/af6dcf3ce2fab00b30ad5e7ad428326750d7c714dad5e4ebf1b890e979f7135f?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>PCEP-30-02 Certified Entry-Level Python Programmer Cert Prep</h2>
+        <p>Issued by LinkedIn Learning<br>March 2025</p>
+        <a href="https://www.linkedin.com/learning/certificates/d090408d7478285ef95ac73e60dff89e5ea76ee01ff2e46c4e80c44f355a2ae2?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Advanced Python: Working with Databases</h2>
+        <p>Issued by LinkedIn Learning<br>March 2025</p>
+        <a href="https://www.linkedin.com/learning/certificates/93d4285d6c205083ce532828e023c984e8b627e34767709f63ac9d77000420d8?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Advanced Python</h2>
+        <p>Issued by LinkedIn Learning<br>January 2025</p>
+        <a href="https://www.linkedin.com/learning/certificates/b40e34a09b309f1a8684a37658fb2ef245b8ce560c355825ece524a2b634b454?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>System Administration Essentials</h2>
+        <p>Issued by Microsoft and LinkedIn<br>December 2024</p>
+        <a href="https://www.linkedin.com/learning/certificates/24db30c337b9764dfda410f8524f60315f67716d40c594359bd98f7a237edb24?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
+      <article class="project-card">
+        <h2>Learning Bash Scripting</h2>
+        <p>Issued by LinkedIn Learning<br>December 2024</p>
+        <a href="https://www.linkedin.com/learning/certificates/211ed04eb17d00ccdd97f40c7ee33bd48cf79d8259f3139404b24060ddcad23e?trk=share_certificate" target="_blank" rel="noopener">View certificate</a>
+      </article>
     </div>
-
-    <div class="cert-card">
-      <h3>🔐 Google Cloud Cybersecurity </h3>
-      <p>Issued by Google Cloud</p>
-      <p><strong>Date:</strong> August 2025</p>
-      <a href="assets/pdf/cloud cybersecurity.pdf" target="_blank">View Certificate</a>
-    </div>
-
-    <!-- Existing certificates -->
-    <div class="cert-card">
-      <h3>💻 Learning Bash Scripting</h3>
-      <p>Issued by LinkedIn Learning</p>
-      <p><strong>Date:</strong> December 2024</p>
-      <a href="https://www.linkedin.com/learning/certificates/211ed04eb17d00ccdd97f40c7ee33bd48cf79d8259f3139404b24060ddcad23e?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="cert-card">
-      <h3>🛡️ System Administration Essentials</h3>
-      <p>Issued by Microsoft & LinkedIn</p>
-      <p><strong>Date:</strong> December 2024</p>
-      <a href="https://www.linkedin.com/learning/certificates/24db30c337b9764dfda410f8524f60315f67716d40c594359bd98f7a237edb24?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="cert-card">
-      <h3>🐍 Advanced Python</h3>
-      <p>Issued by LinkedIn Learning</p>
-      <p><strong>Date:</strong> January 2025</p>
-      <a href="https://www.linkedin.com/learning/certificates/b40e34a09b309f1a8684a37658fb2ef245b8ce560c355825ece524a2b634b454?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="cert-card">
-      <h3>🐍 Advanced Python: Working with Databases</h3>
-      <p>Issued by LinkedIn Learning</p>
-      <p><strong>Date:</strong> March 2025</p>
-      <a href="https://www.linkedin.com/learning/certificates/93d4285d6c205083ce532828e023c984e8b627e34767709f63ac9d77000420d8?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="cert-card">
-      <h3>🐍 Certified Entry-Level Python Programmer (PCEP-30-02) Cert Prep</h3>
-      <p>Issued by LinkedIn Learning</p>
-      <p><strong>Date:</strong> March 2025</p>
-      <a href="https://www.linkedin.com/learning/certificates/d090408d7478285ef95ac73e60dff89e5ea76ee01ff2e46c4e80c44f355a2ae2?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
-    <div class="cert-card">
-      <h3>👨‍💻 Penetration Testing Essential Training (2021)</h3>
-      <p>Issued by LinkedIn Learning</p>
-      <p><strong>Date:</strong> July 2025</p>
-      <a href="https://www.linkedin.com/learning/certificates/af6dcf3ce2fab00b30ad5e7ad428326750d7c714dad5e4ebf1b890e979f7135f?trk=share_certificate" target="_blank">View Certificate</a>
-    </div>
-
   </main>
+
+  <footer>
+    <p>&copy; 2027 Viraj Jadhav</p>
+  </footer>
 </body>
 </html>
