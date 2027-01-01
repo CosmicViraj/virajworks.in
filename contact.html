@@ -1,153 +1,107 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Contact - Viraj</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Viraj Jadhav</title>
+  <link rel="stylesheet" href="styles.css">
   <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-      font-family: 'Poppins', sans-serif;
-    }
+    .contact { max-width: 1000px; margin: 0 auto; padding: 3rem 1.25rem 1rem; display: grid; grid-template-columns: 1fr 1.4fr; gap: 3rem; }
+    .contact h2 { font-size: clamp(1.8rem, 5vw, 2.4rem); line-height: 1.2; color: #1e1e2f; margin-bottom: 1rem; }
+    .direct { list-style: none; margin-top: 1.5rem; overflow-wrap: anywhere; }
+    .direct li { margin-bottom: .6rem; }
+    .direct a { color: #0066cc; font-weight: 600; }
+    form { background: #fff; border: 1px solid #d5d5dd; border-radius: 12px; padding: 1.5rem; }
+    label { display: block; font-weight: 600; margin-bottom: .3rem; }
+    input, textarea { width: 100%; font: inherit; padding: .7rem .85rem; margin-bottom: 1.1rem; border: 1px solid #b9b9c6; border-radius: 8px; }
+    textarea { min-height: 140px; resize: vertical; }
+    input:focus, textarea:focus, button:focus-visible { outline: 3px solid #4da6ff; outline-offset: 1px; }
+    button.btn { width: 100%; border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+    button:disabled { opacity: .65; cursor: wait; }
+    .hidden { display: none; }
+    #status { margin-top: .8rem; font-weight: 600; }
+    #status.ok { color: #17703a; }
+    #status.error { color: #b3261e; }
 
-    body {
-      background: #f4f4f4;
-      color: #333;
-    }
-
-    header {
-      background-color: #1e1e1e;
-      padding: 1rem;
-      color: white;
-      text-align: center;
-    }
-
-    nav a {
-      color: white;
-      margin: 0 10px;
-      text-decoration: none;
-      font-weight: 500;
-    }
-
-    main {
-      max-width: 700px;
-      margin: 3rem auto;
-      padding: 1rem;
-      background-color: white;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
-    }
-
-    h2 {
-      text-align: center;
-      margin-bottom: 1rem;
-      color: #222;
-    }
-
-    form {
-      display: flex;
-      flex-direction: column;
-      gap: 1.2rem;
-    }
-
-    label {
-      font-weight: 600;
-    }
-
-    input, textarea {
-      width: 100%;
-      padding: 12px 15px;
-      border: 1px solid #ccc;
-      border-radius: 8px;
-      font-size: 1rem;
-      resize: vertical;
-    }
-
-    textarea {
-      min-height: 120px;
-    }
-
-    button {
-      background-color: #1e1e1e;
-      color: white;
-      border: none;
-      padding: 12px;
-      border-radius: 8px;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: background-color 0.3s ease;
-    }
-
-    button:hover {
-      background-color: #333;
-    }
-
-    .socials {
-      display: flex;
-      justify-content: center;
-      margin-top: 2rem;
-      gap: 15px;
-    }
-
-    .socials a {
-      font-size: 1.5rem;
-      color: #1e1e1e;
-      transition: color 0.3s ease;
-    }
-
-    .socials a:hover {
-      color: #0073e6;
-    }
-
-    @media (max-width: 600px) {
-      main {
-        margin: 1rem;
-        padding: 1rem;
-      }
+    @media (max-width: 768px) {
+      header nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin-top: .5rem; }
+      .contact { grid-template-columns: 1fr; gap: 2rem; padding-top: 2rem; }
     }
   </style>
 </head>
 <body>
   <header>
-    <h1>Contact Me</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="certificate.html">Certifications</a>
-    </nav>
+    <div class="container">
+      <h1>Contact</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+          <li><a href="certificate.html">Certifications</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="contact-form">
-      <h2>Let's Connect</h2>
-      <form action="https://formspree.io/f/xjkkgyog" method="POST">
-        <label for="name">Your Name</label>
-        <input type="text" name="name" id="name" required />
+  <main class="contact">
+    <div>
+      <h2>Let’s connect</h2>
+      <p>Have a project, an opportunity or a question? Send me a message, or reach me directly.</p>
+      <ul class="direct">
+        <li><a href="mailto:jadhavviraj043@gmail.com">jadhavviraj043@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/virajjadhav03/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://github.com/CosmicViraj" target="_blank" rel="noopener">GitHub</a></li>
+      </ul>
+    </div>
 
-        <label for="email">Your Email</label>
-        <input type="email" name="email" id="email" required />
-
-        <label for="subject">Subject</label>
-        <input type="text" name="subject" id="subject" required />
-
-        <label for="message">Your Message</label>
-        <textarea name="message" id="message" required></textarea>
-
-        <button type="submit">Send Message</button>
-      </form>
-
-      <div class="socials">
-        <a href="https://github.com/CosmicViraj" target="_blank" title="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://www.linkedin.com/in/virajjadhav03/" target="_blank" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-        <a href="mailto:jadhavviraj043@gmail.com" target="_blank" title="Email"><i class="fas fa-envelope"></i></a>
-      </div>
-    </section>
+    <form id="contact-form" action="https://formspree.io/f/xjkkgyog" method="POST">
+      <label for="name">Your name</label>
+      <input type="text" name="name" id="name" autocomplete="name" required>
+      <label for="email">Your email</label>
+      <input type="email" name="email" id="email" autocomplete="email" required>
+      <label for="subject">Subject</label>
+      <input type="text" name="subject" id="subject" required>
+      <label for="message">Your message</label>
+      <textarea name="message" id="message" required></textarea>
+      <input type="text" name="_gotcha" class="hidden" tabindex="-1" autocomplete="off">
+      <button type="submit" class="btn">Send message</button>
+      <p id="status" role="status"></p>
+    </form>
   </main>
+
+  <footer>
+    <p>&copy; 2027 Viraj Jadhav</p>
+  </footer>
+
+  <script>
+    const form = document.getElementById("contact-form");
+    const button = form.querySelector("button");
+    const status = document.getElementById("status");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      button.disabled = true;
+      button.textContent = "Sending…";
+      status.textContent = "";
+      try {
+        const response = await fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" }
+        });
+        if (!response.ok) throw new Error("Send failed");
+        form.reset();
+        status.className = "ok";
+        status.textContent = "Message sent. Thank you, I’ll get back to you soon.";
+      } catch (error) {
+        status.className = "error";
+        status.textContent = "Your message wasn’t sent. Please try again or email me directly.";
+      }
+      button.disabled = false;
+      button.textContent = "Send message";
+    });
+  </script>
 </body>
 </html>
