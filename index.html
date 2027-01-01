@@ -1,26 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-   <!-- ✅ Keywords -->
-  <meta name="keywords" content="Viraj Jadhav, web developer, Java projects, BCA portfolio, IoT developer, frontend developer, Python portfolio" />
-  <!-- ✅ Author -->
-  <meta name="author" content="Viraj Jadhav" />
-  <!-- ✅ Robots -->
-  <meta name="robots" content="index, follow" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="keywords" content="Viraj Jadhav, web developer, Java projects, BCA portfolio, IoT developer, frontend developer, Python portfolio">
+  <meta name="author" content="Viraj Jadhav">
+  <meta name="robots" content="index, follow">
   <title>Viraj Jadhav | Portfolio</title>
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="home.css">
 </head>
 <body>
-
-  <!-- Header Section -->
   <header>
     <div class="container">
-      <h1>👨‍💻 Viraj Jadhav</h1>
+      <h1>Viraj Jadhav</h1>
       <nav>
         <ul>
-          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="index.html" class="active" aria-current="page">Home</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="projects.html">Projects</a></li>
           <li><a href="contact.html">Contact</a></li>
@@ -30,52 +26,77 @@
     </div>
   </header>
 
-  <!-- Main Content -->
-  <main class="home">
-    <section class="intro">
-      <div class="intro-content container">
-
-          <!-- Profile Image -->
-        <div class="profile-img">
-          <img src="assets/images/viraj profile.png" alt="Viraj Jadhav Profile Picture" />
-        
+  <main>
+    <div class="hero">
+      <div>
+        <h2>Hello, I’m Viraj Jadhav</h2>
+        <p class="role">Full-stack developer with a focus on cybersecurity and Android</p>
+        <p class="intro-text">I build secure, practical software and enjoy turning ideas into real-world solutions with clean code and modern tools.</p>
+        <div class="actions">
+          <a href="projects.html" class="btn">View my work</a>
+          <a href="assets/pdf/viraj%20Resume.pdf" class="btn-outline" download>Download resume</a>
+          <a href="assets/pdf/viraj%20Cv.pdf" class="btn-outline" download>Download CV</a>
+        </div>
+        <div class="links">
+          <a href="https://github.com/CosmicViraj" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/virajjadhav03/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:jadhavviraj043@gmail.com">Email</a>
+        </div>
       </div>
+      <div class="portrait">
+        <img src="assets/images/viraj%20profile.png" alt="Portrait of Viraj Jadhav">
+      </div>
+    </div>
 
-        <!-- Text Content -->
-        <div class="text-section">
-          <h2>Hello, I'm <span class="highlight">Viraj</span> 👋</h2>
-          <h3>Full-Stack Developer | Cybersecurity Enthusiast | Android Dev</h3>
-          <p>I specialize in building secure, scalable, and beautiful digital experiences. I love transforming ideas into real-world solutions with clean code & modern tech.</p>
+    <div class="featured">
+      <h2>Featured projects</h2>
+      <div class="featured-grid">
+        <article>
+          <h3>GeminiMindVault</h3>
+          <p>AI journaling app with Google sign-in, built with Gemini, Firebase and Cloud Run.</p>
+          <a href="https://github.com/CosmicViraj/GeminiMindVault" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article>
+          <h3>Spring Boot REST API</h3>
+          <p>Product management API with validation, error handling and tests.</p>
+          <a href="https://github.com/CosmicViraj/spring-boot-crud-api" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article>
+          <h3>RigLab</h3>
+          <p>Desktop app for learning PC hardware by assembling a computer on screen.</p>
+          <a href="https://github.com/CosmicViraj/RigLab" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+        <article>
+          <h3>CyberScope</h3>
+          <p>Security toolkit with Nmap scans, CVE lookup and PDF reports.</p>
+          <a href="https://github.com/CosmicViraj/CyberScope" target="_blank" rel="noopener">View on GitHub</a>
+        </article>
+      </div>
+    </div>
 
-          <!-- CTA Buttons -->
-          <div class="cta-buttons">
-            <a href="projects.html" class="btn">🚀 View My Work</a>
-            <a href="assets/pdf/viraj Cv.pdf" class="btn-secondary" download>📄 Download CV</a>
-            <a href="assets/pdf/viraj Resume.pdf" class="btn-outline" download>📁 Download Resume</a>
-          </div>
-
-          <!-- Social Icons -->
-         <div class="social-icons">
-          <br>
-  <a href="https://github.com/CosmicViraj" target="_blank" title="GitHub Profile">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub icon" />
-  </a>
-  <a href="https://www.linkedin.com/in/virajjadhav03/" target="_blank" title="LinkedIn Profile">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" alt="LinkedIn icon" />
-  </a>
-  <a href="mailto:jadhavviraj043@gmail.com" title="Email Viraj">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Mail_%28iOS%29.svg" alt="Email icon" />
-  </a>
-</div>
-    </section>
+    <div class="areas">
+      <div>
+        <section>
+          <h3>Web development</h3>
+          <p>Websites and web apps, from the interface to the database.</p>
+          <a href="projects.html">See projects</a>
+        </section>
+        <section>
+          <h3>Cybersecurity</h3>
+          <p>Security tools, network analysis and secure coding practices.</p>
+          <a href="certificate.html">See certifications</a>
+        </section>
+        <section>
+          <h3>Android apps</h3>
+          <p>Mobile apps built while learning Kotlin and Android development.</p>
+          <a href="about.html">More about me</a>
+        </section>
+      </div>
+    </div>
   </main>
 
-  <!-- Footer -->
   <footer>
-    <div class="container">
-      <p>© 2025 Viraj Jadhav. All rights reserved.</p>
-    </div>
+    <p>&copy; 2027 Viraj Jadhav. All rights reserved.</p>
   </footer>
-
 </body>
 </html>
