@@ -1,57 +1,74 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Projects | Viraj</title>
-  <link rel="stylesheet" href="styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects | Viraj Jadhav</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    .projects { max-width: 1100px; margin: 0 auto; padding: 1rem 1.25rem; }
+    .project-section { margin-top: 2rem; }
+    .project-section h2 { font-size: 1.5rem; color: #1e1e2f; margin-bottom: 1rem; }
+    .project-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 1rem; }
+    .project-card { display: flex; flex-direction: column; background: #fff; border: 1px solid #d5d5dd; border-radius: 10px; padding: 1.25rem; overflow-wrap: anywhere; }
+    .project-card h3 { font-size: 1.1rem; line-height: 1.3; margin-bottom: .5rem; }
+    .project-card p { margin-bottom: 1rem; }
+    .project-card a { margin-top: auto; color: #0066cc; font-weight: 600; }
+    @media (max-width: 768px) {
+      header nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin-top: .5rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>Projects</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="projects.html">Projects</a>
-      <a href="contact.html">Contact</a>
-      <a href="certificate.html">Certifications</a>
-    </nav>
+    <div class="container">
+      <h1>Projects</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="projects.html" class="active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="certificate.html">Certifications</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    
-
-  <div class="project-section">
-    <h2>Web Projects</h2>
-    <div class="project-list" id="web-projects"></div>
-  </div>
-
-  <div class="project-section">
-    <h2>Android Projects</h2>
-    <div class="project-list" id="android-projects"></div>
-  </div>
-
-  <div class="project-section">
-    <h2>Cybersecurity Projects</h2>
-    <div class="project-list" id="cyber-projects"></div>
-  </div>
-
-  <div class="project-section">
-    <h2>Networking Projects</h2>
-    <div class="project-list" id="network-projects"></div>
-  </div>
-
-  <div class="project-section">
-    <h2>Encryption & Cryptography</h2>
-    <div class="project-list" id="crypto-projects"></div>
-  </div>
-
-  <div class="project-section">
-    <h2>Academic & Mini Projects</h2>
-    <div class="project-list" id="academic-projects"></div>
-  </div>
-
-
+  <main class="projects">
+    <section class="project-section">
+      <h2>Web Projects</h2>
+      <div class="project-grid" id="web-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Mobile Apps</h2>
+      <div class="project-grid" id="mobile-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Desktop Apps</h2>
+      <div class="project-grid" id="desktop-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Cybersecurity Projects</h2>
+      <div class="project-grid" id="cyber-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Networking Projects</h2>
+      <div class="project-grid" id="network-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Encryption and Cryptography</h2>
+      <div class="project-grid" id="crypto-projects"></div>
+    </section>
+    <section class="project-section">
+      <h2>Academic and Mini Projects</h2>
+      <div class="project-grid" id="academic-projects"></div>
+    </section>
   </main>
+
+  <footer>
+    <p>&copy; 2027 Viraj Jadhav</p>
+  </footer>
 
   <script src="script.js"></script>
 </body>
