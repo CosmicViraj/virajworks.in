@@ -3,96 +3,103 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>About Me - Viraj Jadhav</title>
+  <title>About | Viraj Jadhav</title>
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .about { max-width: 900px; margin: 0 auto; padding: 3rem 1.25rem 1rem; overflow-wrap: break-word; }
+    .about h2 { font-size: clamp(1.8rem, 5vw, 2.6rem); line-height: 1.2; color: #1e1e2f; margin-bottom: .5rem; }
+    .about .role { font-size: 1.1rem; color: #0066cc; font-weight: 600; margin-bottom: 1.5rem; }
+    .about p { max-width: 70ch; margin-bottom: 1rem; }
+    .about section { border-top: 1px solid #d5d5dd; padding-top: 1.75rem; margin-top: 2.25rem; }
+    .about h3 { font-size: 1.35rem; color: #1e1e2f; margin-bottom: 1rem; }
+    .skills { display: grid; grid-template-columns: 13rem 1fr; gap: .75rem 1.5rem; }
+    .skills dt { font-weight: 600; color: #1e1e2f; }
+    .about ul.certs { padding-left: 1.2rem; }
+    .certs li { margin-bottom: .35rem; }
+    .about ul.tags { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem; }
+    .tags li { background: #fff; border: 1px solid #d5d5dd; border-radius: 6px; padding: .3rem .75rem; font-size: .95rem; }
+
+    @media (max-width: 768px) {
+      header nav ul { flex-direction: row; flex-wrap: wrap; justify-content: center; gap: .25rem 1rem; margin-top: .5rem; }
+    }
+    @media (max-width: 600px) {
+      .about { padding-top: 2rem; }
+      .skills { grid-template-columns: 1fr; gap: 0; }
+      .skills dd { margin-bottom: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <header>
-    <h1>About Me</h1>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="projects.html">projects</a>
-      <a href="about.html" class="active">About</a>
-      <a href="contact.html">Contact</a>
-      <a href="certificate.html">Certifications</a>
-    </nav>
+    <div class="container">
+      <h1>About Me</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html" class="active" aria-current="page">About</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="certificate.html">Certifications</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main class="about-container">
-    <section class="bio">
-      
-    <h2>Hello, I'm Viraj Jadhav 👋</h2>
+  <main class="about">
+    <h2>Hello, I’m Viraj Jadhav</h2>
+    <p class="role">Aspiring Software Engineer · BCA, JSPM University, Pune</p>
 
-```
-<p>
-    I am an aspiring Software Engineer and a Bachelor of Computer Applications (BCA) student at JSPM University, Pune. 
-    Passionate about technology, I enjoy building practical software solutions, exploring cybersecurity concepts, 
-    and continuously learning modern development tools and frameworks.
-</p>
+    <p>I’m a Bachelor of Computer Applications (BCA) student who enjoys building practical software, exploring cybersecurity and learning modern development tools and frameworks.</p>
+    <p>I started with programming fundamentals in C, C++ and Java, then expanded into Python, Android development, web technologies and databases. I like turning ideas into real projects that solve problems and improve user experiences.</p>
+    <p>I also have a strong interest in ethical hacking and system security. I’m currently learning cloud security, penetration testing fundamentals and secure coding, so the applications I build are both functional and secure.</p>
+    <p>I believe in hands-on learning and collaboration, and I’m always ready to take on new challenges, from web and Android apps to IoT experiments.</p>
 
-<p>
-    My technical journey began with programming fundamentals in C, C++, and Java and has expanded into Python development, 
-    Android application development, web technologies, databases, and cybersecurity. I enjoy turning ideas into real-world 
-    projects that solve problems and improve user experiences.
-</p>
+    <section>
+      <h3>Technical Skills</h3>
+      <dl class="skills">
+        <dt>Programming</dt><dd>Java, Python, C, C++, JavaScript</dd>
+        <dt>Web development</dt><dd>HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS</dd>
+        <dt>App development</dt><dd>Android (Kotlin basics), Tkinter GUI</dd>
+        <dt>Databases and tools</dt><dd>MySQL, Firebase, Git, GitHub, XAMPP</dd>
+        <dt>Cybersecurity</dt><dd>Kali Linux, Nmap, Wireshark, Metasploit, security awareness</dd>
+        <dt>Cloud and systems</dt><dd>Google Cloud fundamentals, Linux, Bash scripting</dd>
+        <dt>Soft skills</dt><dd>Problem solving, teamwork, communication, time management</dd>
+      </dl>
+    </section>
 
-<p>
-    Alongside software development, I have a strong interest in cybersecurity, ethical hacking, and system security. 
-    I am actively learning cloud security, penetration testing fundamentals, and secure coding practices to build applications 
-    that are both functional and secure.
-</p>
+    <section>
+      <h3>Education</h3>
+      <p><strong>Bachelor of Computer Applications (BCA)</strong><br>JSPM University, Pune<br>2023 – 2026</p>
+    </section>
 
-<p>
-    I believe in continuous improvement, hands-on learning, and collaboration. Whether it's developing web applications, 
-    creating Android apps, experimenting with IoT projects, or contributing to innovative ideas, I am always excited to 
-    take on new challenges and expand my skill set.
-</p>
+    <section>
+      <h3>Certifications and Learning</h3>
+      <ul class="certs">
+        <li>Google Cloud Cybersecurity Virtual Internship</li>
+        <li>Android Developer Virtual Internship</li>
+        <li>Career Essentials in System Administration</li>
+        <li>Python Essentials Certification</li>
+        <li>Bash Scripting Course Completion</li>
+      </ul>
+    </section>
 
-<h3>Technical Skills</h3>
-<ul>
-    <li>⚙️ Programming: Java, Python, C, C++, JavaScript</li>
-    <li>🌐 Web Development: HTML5, CSS3, JavaScript, Bootstrap, Tailwind CSS</li>
-    <li>📱 Application Development: Android Development (Kotlin Basics), Tkinter GUI</li>
-    <li>🗄️ Databases & Tools: MySQL, Firebase, Git, GitHub, XAMPP</li>
-    <li>🔐 Cybersecurity: Kali Linux, Nmap, Wireshark, Metasploit, Security Awareness</li>
-    <li>☁️ Cloud & Systems: Google Cloud Fundamentals, Linux, Bash Scripting</li>
-    <li>🧠 Soft Skills: Problem Solving, Team Collaboration, Communication, Time Management</li>
-</ul>
+    <section>
+      <h3>Areas of Interest</h3>
+      <ul class="tags">
+        <li>Software development</li><li>Full-stack development</li><li>Android development</li>
+        <li>Cybersecurity</li><li>Cloud security</li><li>Ethical hacking</li>
+        <li>IoT projects</li><li>Open source</li><li>Automation</li>
+      </ul>
+    </section>
 
-<h3>Education</h3>
-<p>
-    <strong>Bachelor of Computer Applications (BCA)</strong><br>
-    JSPM University, Pune<br>
-    2023 – 2026
-</p>
-
-<h3>Certifications & Learning</h3>
-<ul>
-    <li>Google Cloud Cybersecurity Virtual Internship</li>
-    <li>Android Developer Virtual Internship</li>
-    <li>Career Essentials in System Administration</li>
-    <li>Python Essentials Certification</li>
-    <li>Bash Scripting Course Completion</li>
-</ul>
-
-<h3>Areas of Interest</h3>
-<p>
-    Software Development • Full-Stack Development • Android Development • Cybersecurity • Cloud Security • 
-    Ethical Hacking • IoT Projects • Open Source • Automation
-</p>
-
-<h3>My Goal</h3>
-<p>
-    My goal is to build a successful career in software engineering while developing expertise in cybersecurity 
-    and cloud technologies. I am actively seeking opportunities to learn, collaborate, and contribute to impactful projects.
-</p>
-```
-
+    <section>
+      <h3>My Goal</h3>
+      <p>I want to build a successful career in software engineering while developing expertise in cybersecurity and cloud technologies. I’m actively looking for opportunities to learn, collaborate and contribute to impactful projects.</p>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2025 Viraj Jadhav</p>
+    <p>&copy; 2027 Viraj Jadhav</p>
   </footer>
 </body>
 </html>
